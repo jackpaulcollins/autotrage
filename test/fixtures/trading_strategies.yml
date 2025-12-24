@@ -1,0 +1,17 @@
+one:
+  user: one
+  name: East West Coast Spread
+  description: Trade on East Coast vs West Coast NFL games
+  strategy_type: east_west_coast_spread
+  platform_ids: "{<%= ActiveRecord::FixtureSet.identify(:kalshi, :platforms) %>}"
+  is_active: true
+  config:
+    min_profit_threshold: 0.05
+    max_position_size: 1000
+    leagues:
+      - nfl
+    allowed_event_types:
+      - nfl_game
+    filters:
+      timezone_match: east_vs_west_coast
+

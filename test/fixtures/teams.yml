@@ -1,0 +1,20 @@
+home_team:
+  league: nfl
+  name: Green Bay Packers
+  short_name: GB
+  timezone: America/Chicago
+  conference: NFC
+  division: North
+  platform_identifiers:
+    kalshi: gb-packers-id-123
+
+away_team:
+  league: nfl
+  name: Chicago Bears
+  short_name: CHI
+  timezone: America/Chicago
+  conference: NFC
+  division: North
+  platform_identifiers:
+    kalshi: chi-bears-id-456
+

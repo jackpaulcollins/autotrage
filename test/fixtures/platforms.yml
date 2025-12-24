@@ -1,0 +1,18 @@
+kalshi:
+  name: kalshi
+  display_name: Kalshi
+  api_base_url: https://api.elections.kalshi.com
+  is_active: true
+  client_class_name: Apis::Kalshi::Client
+  config:
+    api_version: v2
+
+polymarket:
+  name: polymarket
+  display_name: Polymarket
+  api_base_url: https://clob.polymarket.com
+  is_active: true
+  client_class_name: Apis::Polymarket::Client
+  config:
+    api_version: v1
+

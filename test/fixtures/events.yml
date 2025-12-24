@@ -1,0 +1,13 @@
+one:
+  title: Packers vs Bears
+  description: NFL game between Green Bay Packers and Chicago Bears
+  scheduled_start_time: <%= 1.day.from_now %>
+  home_team: home_team
+  away_team: away_team
+  event_type: nfl_game
+  status: scheduled
+  platform_identifiers:
+    kalshi: KXNFLGAME-25DEC27BALGB
+  raw_data:
+    series_ticker: KXNFLGAME
+

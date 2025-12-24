@@ -1,0 +1,21 @@
+one:
+  platform: kalshi
+  event: one
+  platform_market_id: MARKET-123
+  market_type: binary
+  title: Packers Win?
+  subtitle: Will Green Bay Packers win?
+  status: active
+  yes_ask: 60.5
+  yes_bid: 59.0
+  no_ask: 41.0
+  no_bid: 39.5
+  last_price: 60.0
+  liquidity: 10000.0
+  close_time: <%= 2.days.from_now %>
+  expiration_time: <%= 3.days.from_now %>
+  last_synced_at: <%= Time.current %>
+  platform_data:
+    volume: 5000
+    open_interest: 10000
+
